@@ -22,6 +22,23 @@ Aplicação de linha de comando desenvolvida em **Python** para registrar receit
 - Migração de bancos legados para o armazenamento monetário em centavos inteiros.
 - Testes automatizados e integração contínua com GitHub Actions.
 
+### Fluxo principal da aplicação
+
+```mermaid
+flowchart TD
+    A[Iniciar aplicação] --> B[Menu principal]
+    B --> C[Registrar receita ou despesa]
+    B --> D[Consultar lançamentos]
+    B --> E[Editar ou excluir lançamento]
+    B --> F[Consultar relatório mensal]
+    C --> G[Validar dados]
+    D --> H[Consultar SQLite]
+    E --> G
+    G --> I[Salvar alterações no SQLite]
+    F --> H
+    H --> J[Exibir saldo e totais]
+```
+
 ### Tecnologias e conceitos
 
 - **Python 3.12** — lógica da aplicação e regras de negócio.
